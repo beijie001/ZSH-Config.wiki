@@ -12,7 +12,7 @@ export PATH=$PATH:/opt/gradle/gradle-4.5/bin
 
 export NDK="/home/yugui/Android/Sdk/ndk-bundle"
 
-export NDK_ARCH="/home/yugui/Android/Sdk/ndk-bundle/toolchains/arm-linux-and    roideabi-4.9/prebuilt/linux-x86_64"
+export NDK_ARCH="/home/username/Android/Sdk/ndk-bundle/toolchains/arm-linux-and    roideabi-4.9/prebuilt/linux-x86_64"
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting autojump)
 
 source $ZSH/oh-my-zsh.sh
