@@ -1,5 +1,4 @@
 export ZSH=/home/username/.oh-my-zsh
-
 export DEFAULT_USER="username"
 ZSH_THEME="agnoster"
 export PATH="$PATH:/home/yugui/Android/Sdk/platform-tools"
